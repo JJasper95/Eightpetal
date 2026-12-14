@@ -1,0 +1,12 @@
+{
+  "name": "8petal",
+  "type": "module",
+  "version": "0.0.1",
+  "scripts": {
+    "build": "astro build"
+  },
+  "dependencies": {
+    "astro": "^5.5.0",
+    "@astrojs/starlight": "^0.32.0"
+  }
+}
