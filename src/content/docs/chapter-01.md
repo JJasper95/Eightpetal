@@ -5,7 +5,7 @@ description: Disclaimer, framing, and personal background for Eightpetal.
 
 ## Chapter I: Disclaimer & Framing
 
-What I share here is not drawn from a single source or neat text.
+What I share here is not drawn from a single source or text.
 
 Treat this eight-part arc as a map of how the pieces came together for me.
 
