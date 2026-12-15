@@ -1,11 +1,26 @@
-Chapter I: Disclaimer & Framing
-What I share here is not drawn from a single ancient manuscript or authoritative scripture, nor is it an attempt to speak on behalf of any Nation, community, or formal tradition. It is a personal distillation of written histories, oral accounts, family memory, comparative study, and lived experience that I have sat with over time.
-Treat this eight-part arc as a map of how threads have converged for me rather than a literal script or an infallible prophecy. I hold these connections lightly, checking them against honest history, real-world accountability, and the everyday lives of the people around me. Where I name historical figures or movements, I do so to trace patterns of power, survival, and memory across time, while leaving room for correction and deeper learning.
-Chapter II: How I Came to This
-How I came to this is deeply tangled up in my own life and upbringing.
-I was raised by my Nana. Her maternal line carried stories of a long line of Gaelic "witches" and folk practitioners across biological, step, and traditional adoption ties. When her birth mother died of tuberculosis, she was taken away to her paternal grandfather, a doctor in and around the Kamloops Indian Residential School, where Nana also attended school. At Kamloops, her Gaelic was stripped away.
-Her paternal great-grandfather was Frank Oliver, the former Superintendent General of Indian Affairs—a complicated figure whose family history held both betrayal and protection for Irish kin refugees and Indigenous people targeted by genocidal policies. When I was around ten or eleven, Nana started teaching me everything she knew from both sides, long before the Truth and Reconciliation Commission. She knew one day the truth would have to come out, and she wanted me to be able to help set the record straight, especially if family histories faced scrutiny or put me on the spot.
-From her classmates and from her grandfather's internal Indian Affairs vantage point, she learned of pressures toward complete physical genocide. According to the family account, Oliver pushed to replace residential schools with day schools in an effort to reduce the infectious diseases Dr. Bryce warned about, save money, and preserve family ties. Even as a fatalistic racist who viewed First Nations ways as doomed historical relics—much like the old Irish Gaeilge ways he also opposed through the Orange Order of Canada—he did not want children to suffer or die. Overruled by the Prime Minister and Duncan Campbell Scott's mandate, he compromised on a system that kept children underfed, separated from community, and exposed to preventable deadly infections in the service of assimilation and nation-building. The family hoped children would adapt and survive, and that those pushing for outright extermination would fail. Nana taught me much of that history—the Indian Act, forced surrenders, the extermination of the buffalo, and the pass system—though she did not speak openly of her own Gaelic experience yet.
-Growing up, I spent time at my grandparents' cabin on Ktunaxa territory while my mom worked or went to school (where Nana stayed close with Indigenous friends and mentors, including Chief Shoots-Nana, and where my grandpa spoke of descent from a Mormon and Indigenous polygamous marriage without knowing the specific Nation or grandmother). Later, my mom and I moved from British Columbia to Ontario so she could find work, where Mohawk field trips and gatherings also left a lasting mark on me. When my mom became seriously ill and spent months in the ICU, I was taken in by a series of households across different faiths and backgrounds—including closeted lesbian church leaders in the Salvation Army, a Hindu family, two Muslim families, and a Portuguese Catholic neighbor who barely spoke English—until Nana could afford to fly out and care for me, a summer rhythm that continued even after my mom recovered.
-That patchwork of homes, alongside comparative study of world religions, Christian and pre-Christian Celtic traditions, and Bahá'í teachings on progressive revelation and unity, showed me how truth and spiritual guidance echo across peoples. After Nana developed dementia, she unexpectedly began speaking Gaelic—a shock to the family, since none of us spoke it, though a nurse did—and during her lucid moments she explained things she had kept quiet. That led me to research and reconnect with my Gaelic roots and folk-practice ancestry, while noticing recurring patterns across comparative religion and my own dreams pointing toward First Nations.
-Eventually, a Niitsitapi Elder flagged me down on the street, chastised me for living there without knowing the language, and told me to become a nurse for the Blood Tribe—which is what I do today while continuing to study colonial history, advocate for clients, and answer my son's hard questions. On my dad's side, genealogical research traced our line to the Lords of the Gaelic Isles and the Ollamh—the hereditary learned class of law, medicine, genealogy, and history-keepers—many of whom were killed in the Glencoe massacre or during the Jacobite uprisings, or reduced to indentured servitude during the Clearances. That path is what led me to study Fénechas and the prophecies.
+---
+title: "Chapter I & II: Framing & How I Came to This"
+description: Disclaimer, framing, and personal background for Eightpetal.
+---
+
+## Chapter I: Disclaimer & Framing
+
+What I share here is not drawn from a single source or neat text.
+
+Treat this eight-part arc as a map of how the pieces came together for me.
+
+## Chapter II: How I Came to This
+
+How I came to this is deeply tangled up in my own life.
+
+I was raised by my Nana. Her maternal line carries deep roots and memory.
+
+Her paternal great-grandfather was Frank Oliver.
+
+From her classmates and from her grandfather, I learned hard truths about history.
+
+Growing up, I spent time at my grandparents' places and across different homes.
+
+That patchwork of homes, alongside comparative study, shaped how I see faith and history.
+
+Eventually, a Niitsitapi Elder flagged me down and pointed me toward a new path.
