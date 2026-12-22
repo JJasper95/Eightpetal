@@ -3,7 +3,7 @@ title: Eightpetal
 description: The Celtic Revival Prophecies
 ---
 
-![Mountain Avens (Dryas octopetala)](../../assets/mountain-avens.jpg)
+![Mountain Avens (Dryas octopetala)](../../../DRYAS_OCTOPETALA_-_GENTO_-_IB-558_(Rosa_de_roca).JPG)
 
 Welcome to **Eightpetal**.
 
