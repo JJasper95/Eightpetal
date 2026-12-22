@@ -8,9 +8,10 @@ description: The Celtic Revival Prophecies
 Welcome to **Eightpetal**.
 
 ## Contents
-- [Chapter I & II: Framing & How I Came to This](/chapter-01/)
-- [Chapter III: History, Law, and Prophetic Lineage](/chapter-03/)
-- [Chapter IV](/chapter-04/)
+- [Chapter I](/ch-01/)
+- [Chapter II](/ch-02/)
+- [Chapter III](/ch-03/)
+- [Chapter IV](/ch-04/)
 
 ---
 
