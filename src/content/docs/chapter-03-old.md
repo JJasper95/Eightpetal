@@ -1,5 +1,5 @@
 ---
-title: "Chapter III: Prophecies of the Gaels"
+title: "Chapter III(old): Prophecies of the Gaels"
 description: Background & Details regarding Gael prophecies in diaspora & relation to peoples.
 ---
 
